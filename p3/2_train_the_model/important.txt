@@ -1,0 +1,16 @@
+The model Training used (GCN, GAT, GraphSAGE)
+also gives the scores for each model.
+
+
+3 inputs:
+1. "text_vectors.npy" --->full dataset(502k) data --> text_vectors.npy
+2. "massive_edge_index.pt"
+3. dataset (labeled one)
+
+output 3 files:
+
+1. gat_propaganda_model.pt
+2. gcn_propaganda_model.pt
+3. graphsage_propaganda_model.pt
+
+now those models can be used for evaluation.

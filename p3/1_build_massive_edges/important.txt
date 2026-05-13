@@ -1,0 +1,8 @@
+Used FAISS model by META
+and used kth nearest neighbor algorithm.
+
+
+input ---> "text_vectors.npy" --->full dataset(502k) data --> text_vectors.npy
+output--->massive_edge_index.pt --->
+
+after text embedding we should run the script and actually it's a replacement of DGI.

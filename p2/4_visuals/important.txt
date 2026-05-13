@@ -1,0 +1,10 @@
+this file is not really needed;
+
+
+but 
+
+takes 2 input:
+1. text_vectors.npy
+2. final_clusters.csv
+
+and gives a visual representation file

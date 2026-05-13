@@ -1,0 +1,8 @@
+building the actual graph
+
+takes 2 input:
+1. dataset
+2. text_vectors.npy (enbedding texts, vector form)
+
+gives 1 output:
+1. graph_embeddings.npy (the ultimate graph)

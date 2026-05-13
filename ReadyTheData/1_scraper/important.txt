@@ -1,0 +1,8 @@
+input files 2:
+
+1. urls.csv (urls)
+2. proxies.txt (input proxy)
+
+output file:
+
+1. propaganda_dataset.csv (collected data)

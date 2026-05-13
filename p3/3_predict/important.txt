@@ -1,0 +1,24 @@
+The Inputs:
+This script requires two types of inputs: Static Files (which must be in the same folder before running it) and Interactive Input (which should be provided while it runs).
+
+1. Static File Inputs (Loaded automatically):
+	1. text_vectors.npy: Your existing database of 502,000 BERT embeddings. The script uses this to find if the new post is similar to 	   anything you've already analyzed.
+
+	2. massive_edge_index.pt: Your existing graph connections (the FAISS output).
+
+	3. gnn_propaganda_model.pt: The saved, pre-trained weights of your GCN/GAT/GraphSAGE (must rename it as gnn_propaganda_model.pt). 
+
+2. Interactive Input (Provided by you):
+	
+	A Text String: Once the script starts running, the terminal will pause and display the prompt: Enter the text of the new Reddit post (or type 'quit' to exit):. You simply paste the title or body of a Reddit post here and press Enter.
+
+
+The Outputs:
+
+This script does not save any new files (it won't overwrite your .npy or .csv files). All outputs are printed directly to your terminal screen in real-time. For every text snippet you enter, the script will output three specific things:
+
+	1. The Network Connection Count:  Example Output: Found 14 similar posts in the existing network. Meaning: It tells you how many nodes in your 502k graph had a cosine similarity of  0.6 with the text you just typed.
+
+	2. The Exact Probability Score:  Example Output: Propaganda Probability: 87.45% Meaning: The raw confidence score from the Graph Neural Network after analyzing the text and its connections.
+
+	3. The Final Verdict (The Label):Example Output: Verdict: FLAGGED AS PROPAGANDA (Label: 1) or Verdict: NON-PROPAGANDA (Label: 0)Meaning: The hard classification based on the 0.5 (50%) threshold, strictly leveled as 1 for propaganda and 0 for non-propaganda.

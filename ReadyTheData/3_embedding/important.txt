@@ -1,0 +1,9 @@
+
+this embedding is done by BERT model developed by google
+
+
+takes the dataset as input 
+
+and
+
+gives the output file "text_vectors.npy" (the vector form (node))

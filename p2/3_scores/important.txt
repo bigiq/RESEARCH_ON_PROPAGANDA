@@ -1,0 +1,10 @@
+
+
+
+takes 2 input:
+1. dataset
+2. final_clusters.csv
+
+
+
+and gives out the scores
